@@ -1,6 +1,6 @@
 """
 ScrapeLab — Dashboard Layout
-Defines the full Dash UI: sidebar, charts, stats panel, and data table.
+Premium dark-lab UI with glassmorphism, KPI cards, and animated accents.
 """
 
 import dash_ag_grid as dag
@@ -22,16 +22,20 @@ def build_layout():
             _navbar(),
 
             # -- Main content --
-            dbc.Container(
-                fluid=True,
+            html.Div(
                 className="main-content",
                 children=[
-                    dbc.Row([
-                        # Sidebar
-                        dbc.Col(_sidebar(), width=3, className="sidebar-col"),
-                        # Content area
-                        dbc.Col(_content_area(), width=9, className="content-col"),
-                    ]),
+                    # KPI hero row
+                    html.Div(id="kpi-row", className="kpi-row"),
+
+                    # Body: sidebar + charts
+                    html.Div(
+                        className="body-grid",
+                        children=[
+                            _sidebar(),
+                            _content_area(),
+                        ],
+                    ),
                 ],
             ),
 
@@ -46,84 +50,129 @@ def build_layout():
 # ================================================================ #
 
 def _navbar():
-    return dbc.Navbar(
-        dbc.Container([
-            dbc.NavbarBrand(
-                [html.Span("🧪", className="brand-icon"), " ScrapeLab"],
-                className="brand-text",
-            ),
-            dbc.Nav([
-                dbc.NavItem(dbc.NavLink("Dashboard", href="/", active=True)),
-                dbc.NavItem(
-                    dbc.Button(
-                        [html.I(className="fas fa-sync-alt me-2"), "Re-scrape"],
-                        id="btn-rescrape",
-                        color="success",
-                        size="sm",
-                        className="rescrape-btn",
-                    )
-                ),
-            ], className="ms-auto", navbar=True),
-        ], fluid=True),
-        color="dark",
-        dark=True,
+    return html.Nav(
         className="app-navbar",
+        children=[
+            html.Div(
+                className="nav-inner",
+                children=[
+                    # Left: brand
+                    html.Div(
+                        className="nav-brand",
+                        children=[
+                            html.Div(className="brand-glow"),
+                            html.Span("🧪", className="brand-icon"),
+                            html.Span("Scrape", className="brand-word-1"),
+                            html.Span("Lab", className="brand-word-2"),
+                        ],
+                    ),
+                    # Right: actions
+                    html.Div(
+                        className="nav-actions",
+                        children=[
+                            html.Div(
+                                className="nav-status-pill",
+                                children=[
+                                    html.Span(className="status-dot"),
+                                    html.Span("Live", className="status-text"),
+                                ],
+                            ),
+                            html.Button(
+                                id="btn-rescrape",
+                                className="rescrape-btn",
+                                children=[
+                                    html.I(className="fas fa-bolt"),
+                                    html.Span("Re-scrape"),
+                                ],
+                            ),
+                        ],
+                    ),
+                ],
+            ),
+        ],
     )
 
 
 def _sidebar():
-    return html.Div(
+    return html.Aside(
         className="sidebar-panel",
         children=[
-            html.H5("⚙ Filters", className="sidebar-title"),
-            html.Hr(),
+            # Header
+            html.Div(
+                className="sidebar-header",
+                children=[
+                    html.Div(className="sidebar-header-icon", children=[
+                        html.I(className="fas fa-sliders-h"),
+                    ]),
+                    html.Span("Control Panel", className="sidebar-title"),
+                ],
+            ),
+
+            html.Div(className="sidebar-divider"),
 
             # Dataset selector
-            html.Label("Dataset", className="filter-label"),
-            dcc.Dropdown(
-                id="dd-dataset",
-                placeholder="Select a dataset…",
-                className="filter-dropdown",
-            ),
-
-            html.Br(),
+            html.Div(className="filter-group", children=[
+                html.Div(className="filter-group-header", children=[
+                    html.I(className="fas fa-database filter-icon"),
+                    html.Label("Dataset", className="filter-label"),
+                ]),
+                dcc.Dropdown(
+                    id="dd-dataset",
+                    placeholder="Select a dataset…",
+                    className="filter-dropdown",
+                    clearable=False,
+                ),
+            ]),
 
             # Column filter
-            html.Label("Column", className="filter-label"),
-            dcc.Dropdown(
-                id="dd-column",
-                placeholder="Select column…",
-                className="filter-dropdown",
-            ),
-
-            html.Br(),
+            html.Div(className="filter-group", children=[
+                html.Div(className="filter-group-header", children=[
+                    html.I(className="fas fa-columns filter-icon"),
+                    html.Label("Column", className="filter-label"),
+                ]),
+                dcc.Dropdown(
+                    id="dd-column",
+                    placeholder="Select column…",
+                    className="filter-dropdown",
+                ),
+            ]),
 
             # Date range (shown only when date columns exist)
             html.Div(
                 id="date-range-container",
                 style={"display": "none"},
                 children=[
-                    html.Label("Date Range", className="filter-label"),
-                    dcc.DatePickerRange(
-                        id="date-range",
-                        className="filter-date",
-                    ),
-                    html.Br(),
+                    html.Div(className="filter-group", children=[
+                        html.Div(className="filter-group-header", children=[
+                            html.I(className="fas fa-calendar-alt filter-icon"),
+                            html.Label("Date Range", className="filter-label"),
+                        ]),
+                        dcc.DatePickerRange(id="date-range", className="filter-date"),
+                    ]),
                 ],
             ),
 
             # Search input
-            html.Label("Search Rows", className="filter-label"),
-            dbc.Input(
-                id="input-search",
-                placeholder="Search…",
-                type="text",
-                className="filter-search",
-            ),
+            html.Div(className="filter-group", children=[
+                html.Div(className="filter-group-header", children=[
+                    html.I(className="fas fa-search filter-icon"),
+                    html.Label("Search", className="filter-label"),
+                ]),
+                dbc.Input(
+                    id="input-search",
+                    placeholder="Filter rows…",
+                    type="text",
+                    className="filter-search",
+                ),
+            ]),
 
-            html.Br(),
+            html.Div(className="sidebar-divider"),
 
             # Summary stats
+            html.Div(className="sidebar-section-header", children=[
+                html.I(className="fas fa-chart-pie sidebar-section-icon"),
+                html.Span("Statistics", className="sidebar-section-title"),
+            ]),
             html.Div(id="stats-panel", className="stats-panel"),
 
             # Scrape status
@@ -133,25 +182,67 @@ def _sidebar():
 
 
 def _content_area():
-    return html.Div(
+    return html.Main(
         className="content-panel",
         children=[
-            # Charts row 1
-            dbc.Row([
-                dbc.Col(dcc.Graph(id="chart-bar", className="chart-card"), md=6),
-                dbc.Col(dcc.Graph(id="chart-line", className="chart-card"), md=6),
-            ], className="chart-row"),
+            # Charts row 1: bar + line
+            html.Div(
+                className="charts-grid-2",
+                children=[
+                    html.Div(className="chart-wrapper", children=[
+                        html.Div(className="chart-header", children=[
+                            html.Div(className="chart-header-left", children=[
+                                html.I(className="fas fa-chart-bar chart-icon"),
+                                html.Span("Distribution", className="chart-label"),
+                            ]),
+                            html.Div(className="chart-badge", children="BAR"),
+                        ]),
+                        dcc.Graph(id="chart-bar", className="chart-graph",
+                                  config={"displayModeBar": False}),
+                    ]),
+                    html.Div(className="chart-wrapper", children=[
+                        html.Div(className="chart-header", children=[
+                            html.Div(className="chart-header-left", children=[
+                                html.I(className="fas fa-chart-line chart-icon"),
+                                html.Span("Trend", className="chart-label"),
+                            ]),
+                            html.Div(className="chart-badge", children="LINE"),
+                        ]),
+                        dcc.Graph(id="chart-line", className="chart-graph",
+                                  config={"displayModeBar": False}),
+                    ]),
+                ],
+            ),
 
-            # Charts row 2
-            dbc.Row([
-                dbc.Col(dcc.Graph(id="chart-scatter", className="chart-card"), md=12),
-            ], className="chart-row"),
+            # Chart row 2: scatter full width
+            html.Div(
+                className="charts-grid-1",
+                children=[
+                    html.Div(className="chart-wrapper chart-wrapper-wide", children=[
+                        html.Div(className="chart-header", children=[
+                            html.Div(className="chart-header-left", children=[
+                                html.I(className="fas fa-braille chart-icon"),
+                                html.Span("Correlation", className="chart-label"),
+                            ]),
+                            html.Div(className="chart-badge chart-badge-alt", children="SCATTER"),
+                        ]),
+                        dcc.Graph(id="chart-scatter", className="chart-graph",
+                                  config={"displayModeBar": False}),
+                    ]),
+                ],
+            ),
 
             # Data table
             html.Div(
-                className="table-card",
+                className="table-wrapper",
                 children=[
-                    html.H5("📋 Raw Data", className="table-title"),
+                    html.Div(className="table-header", children=[
+                        html.Div(className="table-header-left", children=[
+                            html.I(className="fas fa-table table-icon"),
+                            html.Span("Data Explorer", className="table-label"),
+                        ]),
+                        html.Div(className="table-row-count", id="table-row-badge"),
+                    ]),
                     dag.AgGrid(
                         id="data-table",
                         columnDefs=[],
@@ -168,7 +259,7 @@ def _content_area():
                             "animateRows": True,
                         },
                         className="ag-theme-alpine-dark",
-                        style={"height": "500px"},
+                        style={"height": "520px"},
                     ),
                 ],
             ),
@@ -178,6 +269,17 @@ def _content_area():
 
 def _footer():
     return html.Footer(
-        html.P("ScrapeLab v1.0.0 — Experiment with Web Data"),
         className="app-footer",
+        children=[
+            html.Div(className="footer-glow"),
+            html.Div(
+                className="footer-inner",
+                children=[
+                    html.Span("🧪", className="footer-icon"),
+                    html.Span("ScrapeLab v1.0.0", className="footer-brand"),
+                    html.Span("—", className="footer-sep"),
+                    html.Span("Experiment with Web Data", className="footer-tagline"),
+                ],
+            ),
+        ],
     )
