@@ -1,0 +1,91 @@
+title,link,rank,site
+Setting up a free *.city.state.us locality domain,https://fredchan.org/blog/locality-domains-guide/,1.0,fredchan.org
+Why I'm leaving GitHub for Forgejo,https://jorijn.com/en/blog/leaving-github-for-forgejo/,2.0,jorijn.com
+I Moved My Digital Stack to Europe,https://monokai.com/articles/how-i-moved-my-digital-stack-to-europe/,3.0,monokai.com
+Reverting the incremental GC in Python 3.14 and 3.15,https://discuss.python.org/t/reverting-the-incremental-gc-in-python-3-14-and-3-15/107014,4.0,python.org
+Kickstarter Is Forced to Ban Adult Content by Payment Processors,https://kotaku.com/kickstarter-is-the-latest-platform-seemingly-forced-to-ban-adult-content-by-payment-processors-2000695648,5.0,kotaku.com
+Preserving Fisher-Price Pixter,https://dmitry.gr/?r=05.Projects&proj=37.%20Pixter,6.0,dmitry.gr
+Dutch suicide prevention website shares data with tech companies without consent,https://nltimes.nl/2026/05/13/dutch-suicide-prevention-hotline-shares-visitor-data-tech-companies,7.0,nltimes.nl
+An idiot's guide to lead optimisation for proteins,https://magnusross.github.io/posts/protein-lead-optimisation-1/,8.0,magnusross.github.io
+New stainless steel can survive conditions for hydrogen production in seawater,https://www.sciencedaily.com/releases/2026/05/260510030950.htm,9.0,sciencedaily.com
+Nailing jelly to a wall: is it possible? (2005),https://greem.co.uk/otherbits/jelly.html,10.0,greem.co.uk
+50K Tahoe residents need power as utility eyes redirecting lines to data centers,https://fortune.com/2026/05/12/lake-tahoe-data-center-49000-residents-power-source/,11.0,fortune.com
+Restore full BambuNetwork support for Bambu Lab printers,https://github.com/FULU-Foundation/OrcaSlicer-bambulab,12.0,github.com/fulu-foundation
+Heritability of human life span is ~50% when heritability is redefined,https://dynomight.net/lifespan/,13.0,dynomight.net
+Substrate (YC S24) Is Hiring a Technical Success Manager,https://www.ycombinator.com/companies/substrate/jobs/T2fMBhD-technical-success-manager,14.0,ycombinator.com
+Web Server on a Nintendo Wii,http://wii.sjmulder.nl/,15.0,sjmulder.nl
+Deterministic Fully-Static Whole-Binary Translation Without Heuristics,https://arxiv.org/abs/2605.08419,16.0,arxiv.org
+Using OR-Tools CP-SAT for Scheduling Problems,https://atalaykutlay.com/or-tools-cp-sat-for-scheduling-problems.html,17.0,atalaykutlay.com
+Googlebook,https://googlebook.google/,18.0,googlebook.google
+Show HN: Needle: We Distilled Gemini Tool Calling into a 26M Model,https://github.com/cactus-compute/needle,19.0,github.com/cactus-compute
+Open Source Resistance: keep OSS alive on company time,https://ossresistance.com/,20.0,ossresistance.com
+The Boring Part of Bell Labs (2025),https://acesounderglass.com/2025/11/15/the-boring-part-of-bell-labs/,21.0,acesounderglass.com
+Why senior developers fail to communicate their expertise,https://www.nair.sh/guides-and-opinions/communicating-your-expertise/why-senior-developers-fail-to-communicate-their-expertise,22.0,nair.sh
+How to make your text look futuristic (2016),https://typesetinthefuture.com/2016/02/18/futuristic/,23.0,typesetinthefuture.com
+"The limits of Rust, or why you should probably not follow Amazon and Cloudflare",https://kerkour.com/the-limits-of-rust,24.0,kerkour.com
+CERT is releasing six CVEs for serious security vulnerabilities in dnsmasq,https://lists.thekelleys.org.uk/pipermail/dnsmasq-discuss/2026q2/018471.html,25.0,thekelleys.org.uk
+Scrcpy v4.0,https://github.com/Genymobile/scrcpy/releases/tag/v4.0,26.0,github.com/genymobile
+When “idle” isn't idle: how a Linux kernel optimization became a QUIC bug,https://blog.cloudflare.com/quic-death-spiral-fix/,27.0,cloudflare.com
+"Rendering the Sky, Sunsets, and Planets",https://blog.maximeheckel.com/posts/on-rendering-the-sky-sunsets-and-planets/,28.0,maximeheckel.com
+Traceway: MIT-licensed observability stack you can self-host in ~90s,https://github.com/tracewayapp/traceway,29.0,github.com/tracewayapp
+Quack: The DuckDB Client-Server Protocol,https://duckdb.org/2026/05/12/quack-remote-protocol,30.0,duckdb.org
+Quack: The DuckDB Client-Server Protocol,https://duckdb.org/2026/05/12/quack-remote-protocol,31.0,duckdb.org
+My graduation cap runs Rust,https://ericswpark.com/blog/2026/2026-05-12-my-graduation-cap-runs-rust/,32.0,ericswpark.com
+"As researchers age, they produce less disruptive work",https://nautil.us/is-this-why-science-advances-one-funeral-at-a-time-1280650,33.0,nautil.us
+The vi family,https://lpar.ATH0.com/posts/2026/05/the-vi-family/,34.0,ath0.com
+The Future of Obsidian Plugins,https://obsidian.md/blog/future-of-plugins/,35.0,obsidian.md
+Kraftwerk's radical 1976 track,https://www.bbc.com/culture/article/20260511-kraftwerks-radical-1976-track-radioactivity-became-an-anti-nuclear-anthem,36.0,bbc.com
+Reimagining the mouse pointer for the AI era,https://deepmind.google/blog/ai-pointer/,37.0,deepmind.google
+EU browser choice rules send millions more users Firefox's way,https://www.theregister.com/software/2026/05/12/eu-law-bestows-6m-more-firefox-users-upon-us-moz-says/5238623,38.0,theregister.com
+SecurityBaseline.eu,https://internetcleanup.foundation/2026/05/european-governments-3000-tracking-sites-1000-phpmyadmins-and-99pct-poorly-encrypted-email-introducing-securitybaseline-eu/,39.0,internetcleanup.foundation
+"Fc, a lossless compressor for floating-point streams",https://github.com/xtellect/fc,40.0,github.com/xtellect
+What if there was no BASIC in EndBASIC?,https://blogsystem5.substack.com/p/no-basic-in-endbasic,41.0,blogsystem5.substack.com
+Up in Smoke,https://thebaffler.com/odds-and-ends/the-profession-that-does-not-exist-symposium,42.0,thebaffler.com
+Redis and the Cost of Ambition,https://charlesleifer.com/blog/redis-and-the-cost-of-ambition/,43.0,charlesleifer.com
+"Tell NYT, Atlantic, USA Today to keep Wayback Machine",https://www.savethearchive.com/newsleaders/,44.0,savethearchive.com
+Bambu Lab is abusing the open source social contract,https://www.jeffgeerling.com/blog/2026/bambu-lab-abusing-open-source-social-contract/,45.0,jeffgeerling.com
+What Is BusyBox?,https://specular.fi/post/what-is-busybox,46.0,specular.fi
+Starship V3,https://www.spacex.com/updates#starship-v3,47.0,spacex.com
+Show HN: Agentic interface for mainframes and COBOL,https://www.hypercubic.ai/hopper,48.0,hypercubic.ai
+"When life gives you lemons, write better error messages",https://wix-ux.com/when-life-gives-you-lemons-write-better-error-messages-46c5223e1a2f,49.0,wix-ux.com
+I made Rust’s cargo copy but for CPP,https://github.com/user-with-username/crow,50.0,github.com/user-with-username
+Launch HN: Voker (YC S24) – Analytics for AI Agents,https://voker.ai,51.0,voker.ai
+Lanzaboote – NixOS Secure Boot,https://x86.lol/generic/2022/11/26/lanzaboote.html,52.0,x86.lol
+AI startup upgrades Euro air traffic systems and raises $5.5M,https://designverse.ai/blog,53.0,designverse.ai
+Show HN: Statewright – Visual state machines that make AI agents reliable,https://github.com/statewright/statewright,54.0,github.com/statewright
+Referer Reality,https://www.robinsloan.com/lab/referer/,55.0,robinsloan.com
+Israel's AI targeting system: how data from a phone become a death sentence,https://www.latimes.com/world-nation/story/2026-05-04/inside-israels-ai-targeting-system-how-data-from-phone-become-death-sentence,56.0,latimes.com
+Show HN: Gigacatalyst – Extend your SaaS with an embedded AI builder,item?id=48110593,57.0,N/A
+Foucault's Order of Things Explained with Trading Cards [video],https://www.youtube.com/watch?v=1TbHYjGvS68,58.0,youtube.com
+Blaise v0.7.0 (alpha) – Independent of Free Pascal compiler,https://github.com/graemeg/blaise/discussions/24,59.0,github.com/graemeg
+Dead.Letter (CVE-2026-45185) – How XBOW found an unauthenticated RCE on Exim,https://xbow.com/blog/dead-letter-cve-2026-45185-xbow-found-rce-exim,60.0,xbow.com
+EFF to 4th Circuit: Electronic Device Searches at the Border Require a Warrant,https://www.eff.org/deeplinks/2026/05/eff-fourth-circuit-electronic-device-searches-border-require-warrant,61.0,eff.org
+Postmortem: TanStack NPM supply-chain compromise,https://tanstack.com/blog/npm-supply-chain-compromise-postmortem,62.0,tanstack.com
+Learning Software Architecture,https://matklad.github.io/2026/05/12/software-architecture.html,63.0,matklad.github.io
+Canada’s Bill C-22 Is a Repackaged Version of Last Year’s Surveillance Nightmare,https://www.eff.org/deeplinks/2026/05/canadas-bill-c-22-repackaged-version-last-years-surveillance-nightmare,64.0,eff.org
+War and Data Centers Are Driving Up the Cost of Fiber Optic Cable,https://www.404media.co/war-and-data-centers-are-driving-up-the-cost-of-fiber-optic-cable/,65.0,404media.co
+Screenshots of Old Desktop OSes,http://www.typewritten.org/Media/,66.0,typewritten.org
+I hate soldering,https://user8.bearblog.dev/rant/,67.0,user8.bearblog.dev
+Extremely Low Frequencies,https://computer.rip/2026-05-09-extremely-low-frequencies.html,68.0,computer.rip
+Europe builds deep. Korea builds fast. General argues neither is enough alone,https://vulpesetleo.substack.com/p/lessons-from-ukraine-industrial-base,69.0,vulpesetleo.substack.com
+Software Internals Book Club,https://eatonphil.com/bookclub.html,70.0,eatonphil.com
+Hardware Attestation as Monopoly Enabler,https://grapheneos.social/@GrapheneOS/116550899908879585,71.0,grapheneos.social
+Riding the D in Los Angeles: city hopes new subway stations will be game changer,https://www.theguardian.com/us-news/2026/may/09/los-angeles-subway-public-transportation,72.0,theguardian.com
+Testing UPS Output Waveforms,https://www.lttlabs.com/articles/2026/05/12/ups-exploration,73.0,lttlabs.com
+The Surprisingly Long Life of the Vacuum Tube,https://www.construction-physics.com/p/the-surprisingly-long-life-of-the,74.0,construction-physics.com
+Zero-native – Build native desktop apps with web UI,https://zero-native.dev,75.0,zero-native.dev
+"If AI writes your code, why use Python?",https://medium.com/@NMitchem/if-ai-writes-your-code-why-use-python-bf8c4ba1a055,76.0,medium.com/nmitchem
+Show HN: TikTok but for scientific papers,https://andreaturchet.github.io/website/index.html,77.0,andreaturchet.github.io
+Bullshit Machines,https://thebullshitmachines.com,78.0,thebullshitmachines.com
+A lost ancient script reveals how writing as we know it began,https://www.newscientist.com/article/2524042-a-lost-ancient-script-reveals-how-writing-as-we-know-it-really-began/,79.0,newscientist.com
+Google finds first AI-developed zero-day that bypasses 2FA,https://www.tomshardware.com/tech-industry/cyber-security/google-finds-first-ai-developed-zero-day-that-bypasses-2fa-self-morphing-malware-and-gemini-powered-backdoors-signal-a-new-era-of-cybercrime,80.0,tomshardware.com
+The Emacsification of Software,https://sockpuppet.org/blog/2026/05/12/emacsification/,81.0,sockpuppet.org
+Local AI needs to be the norm,https://unix.foo/posts/local-ai-needs-to-be-norm/,82.0,unix.foo
+YellowKey Bitlocker Bypass Vulnerability,https://github.com/Nightmare-Eclipse/YellowKey,83.0,github.com/nightmare-eclipse
+Beyond Semantic Similarity,https://arxiv.org/abs/2605.05242,84.0,arxiv.org
+They Live (1988) inspired Adblocker,https://github.com/davmlaw/they_live_adblocker,85.0,github.com/davmlaw
+The Real Story of Troy,https://storica.club/blog/troy-was-real/,86.0,storica.club
+Instructure pays ransom to Canvas hackers,https://www.insidehighered.com/news/tech-innovation/administrative-tech/2026/05/11/instructure-pays-ransom-canvas-hackers,87.0,insidehighered.com
+Profiling.sampling – Statistical Profiler,https://docs.python.org/3.15/library/profiling.sampling.html#module-profiling.sampling,88.0,python.org
+Docker images are hundreds of MB; a full game engine compiles to 35MB WASM,https://bogomolov.work/blog/posts/wasm-vs-docker/,89.0,bogomolov.work
+Microsoft's LinkedIn Is Cutting Jobs in Latest Industry Cull,https://www.bloomberg.com/news/articles/2026-05-13/microsoft-s-linkedin-is-cutting-jobs-in-latest-industry-cull,90.0,bloomberg.com

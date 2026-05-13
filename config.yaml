@@ -1,0 +1,101 @@
+# ============================================================
+# ScrapeLab Configuration
+# ============================================================
+# All scraping targets, thresholds, and scheduling options are
+# configured here — no source code changes needed.
+# ============================================================
+
+# ------ Scraping Targets ------
+targets:
+  - name: "Hacker News"
+    url: "https://news.ycombinator.com/"
+    type: auto            # auto | static | dynamic
+    pagination:
+      enabled: true
+      strategy: next_link  # next_link | infinite_scroll | url_param
+      selector: "a.morelink"
+      max_pages: 3
+    selectors:
+      container: "tr.athing"
+      fields:
+        title: "span.titleline > a"
+        link: "span.titleline > a::attr(href)"
+        rank: "span.rank"
+        site: "span.sitestr"
+
+  - name: "Quotes to Scrape"
+    url: "http://quotes.toscrape.com/"
+    type: static
+    pagination:
+      enabled: true
+      strategy: next_link
+      selector: "li.next > a"
+      max_pages: 3
+    selectors:
+      container: "div.quote"
+      fields:
+        text: "span.text"
+        author: "small.author"
+        tags: "div.tags > a.tag"
+
+  - name: "Books to Scrape"
+    url: "http://books.toscrape.com/"
+    type: static
+    pagination:
+      enabled: true
+      strategy: next_link
+      selector: "li.next > a"
+      max_pages: 3
+    selectors:
+      container: "article.product_pod"
+      fields:
+        title: "h3 > a::attr(title)"
+        price: "p.price_color"
+        availability: "p.instock.availability"
+        rating: "p.star-rating::attr(class)"
+
+# ------ Request Settings ------
+request:
+  delay_min: 1.0          # minimum seconds between requests
+  delay_max: 3.0          # maximum seconds between requests
+  timeout: 30             # request timeout in seconds
+  respect_robots_txt: true
+  rotate_user_agent: true
+  max_retries: 3
+
+# ------ Selenium Settings ------
+selenium:
+  headless: true
+  window_size: "1920x1080"
+  page_load_timeout: 30
+  scroll_pause: 2.0       # seconds to wait between scrolls
+  max_scrolls: 10         # for infinite scroll
+
+# ------ Data Cleaning ------
+cleaning:
+  drop_duplicates: true
+  null_threshold: 0.7     # drop columns with > 70% nulls
+  fill_strategy: sentinel # forward_fill | mean | sentinel
+  sentinel_value: "N/A"
+  strip_whitespace: true
+  parse_dates: true
+  cast_numerics: true
+
+# ------ Scheduler ------
+scheduler:
+  enabled: true
+  interval_hours: 6       # run every N hours
+  log_file: "data/scheduler.log"
+  email_notifications:
+    enabled: false
+    smtp_server: "smtp.gmail.com"
+    smtp_port: 587
+    sender: "your-email@gmail.com"
+    password: ""           # use env variable in production
+    recipient: "recipient@gmail.com"
+
+# ------ Output ------
+output:
+  base_dir: "data"
+  raw_format: both        # csv | json | both
+  cleaned_format: both    # csv | json | both

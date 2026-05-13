@@ -1,0 +1,542 @@
+[
+  {
+    "title":"Setting up a free *.city.state.us locality domain",
+    "link":"https:\/\/fredchan.org\/blog\/locality-domains-guide\/",
+    "rank":"1.",
+    "site":"fredchan.org"
+  },
+  {
+    "title":"Why I'm leaving GitHub for Forgejo",
+    "link":"https:\/\/jorijn.com\/en\/blog\/leaving-github-for-forgejo\/",
+    "rank":"2.",
+    "site":"jorijn.com"
+  },
+  {
+    "title":"I Moved My Digital Stack to Europe",
+    "link":"https:\/\/monokai.com\/articles\/how-i-moved-my-digital-stack-to-europe\/",
+    "rank":"3.",
+    "site":"monokai.com"
+  },
+  {
+    "title":"Reverting the incremental GC in Python 3.14 and 3.15",
+    "link":"https:\/\/discuss.python.org\/t\/reverting-the-incremental-gc-in-python-3-14-and-3-15\/107014",
+    "rank":"4.",
+    "site":"python.org"
+  },
+  {
+    "title":"Kickstarter Is Forced to Ban Adult Content by Payment Processors",
+    "link":"https:\/\/kotaku.com\/kickstarter-is-the-latest-platform-seemingly-forced-to-ban-adult-content-by-payment-processors-2000695648",
+    "rank":"5.",
+    "site":"kotaku.com"
+  },
+  {
+    "title":"Preserving Fisher-Price Pixter",
+    "link":"https:\/\/dmitry.gr\/?r=05.Projects&proj=37.%20Pixter",
+    "rank":"6.",
+    "site":"dmitry.gr"
+  },
+  {
+    "title":"Dutch suicide prevention website shares data with tech companies without consent",
+    "link":"https:\/\/nltimes.nl\/2026\/05\/13\/dutch-suicide-prevention-hotline-shares-visitor-data-tech-companies",
+    "rank":"7.",
+    "site":"nltimes.nl"
+  },
+  {
+    "title":"An idiot's guide to lead optimisation for proteins",
+    "link":"https:\/\/magnusross.github.io\/posts\/protein-lead-optimisation-1\/",
+    "rank":"8.",
+    "site":"magnusross.github.io"
+  },
+  {
+    "title":"New stainless steel can survive conditions for hydrogen production in seawater",
+    "link":"https:\/\/www.sciencedaily.com\/releases\/2026\/05\/260510030950.htm",
+    "rank":"9.",
+    "site":"sciencedaily.com"
+  },
+  {
+    "title":"Nailing jelly to a wall: is it possible? (2005)",
+    "link":"https:\/\/greem.co.uk\/otherbits\/jelly.html",
+    "rank":"10.",
+    "site":"greem.co.uk"
+  },
+  {
+    "title":"50K Tahoe residents need power as utility eyes redirecting lines to data centers",
+    "link":"https:\/\/fortune.com\/2026\/05\/12\/lake-tahoe-data-center-49000-residents-power-source\/",
+    "rank":"11.",
+    "site":"fortune.com"
+  },
+  {
+    "title":"Restore full BambuNetwork support for Bambu Lab printers",
+    "link":"https:\/\/github.com\/FULU-Foundation\/OrcaSlicer-bambulab",
+    "rank":"12.",
+    "site":"github.com\/fulu-foundation"
+  },
+  {
+    "title":"Heritability of human life span is ~50% when heritability is redefined",
+    "link":"https:\/\/dynomight.net\/lifespan\/",
+    "rank":"13.",
+    "site":"dynomight.net"
+  },
+  {
+    "title":"Substrate (YC S24) Is Hiring a Technical Success Manager",
+    "link":"https:\/\/www.ycombinator.com\/companies\/substrate\/jobs\/T2fMBhD-technical-success-manager",
+    "rank":"14.",
+    "site":"ycombinator.com"
+  },
+  {
+    "title":"Web Server on a Nintendo Wii",
+    "link":"http:\/\/wii.sjmulder.nl\/",
+    "rank":"15.",
+    "site":"sjmulder.nl"
+  },
+  {
+    "title":"Deterministic Fully-Static Whole-Binary Translation Without Heuristics",
+    "link":"https:\/\/arxiv.org\/abs\/2605.08419",
+    "rank":"16.",
+    "site":"arxiv.org"
+  },
+  {
+    "title":"Using OR-Tools CP-SAT for Scheduling Problems",
+    "link":"https:\/\/atalaykutlay.com\/or-tools-cp-sat-for-scheduling-problems.html",
+    "rank":"17.",
+    "site":"atalaykutlay.com"
+  },
+  {
+    "title":"Googlebook",
+    "link":"https:\/\/googlebook.google\/",
+    "rank":"18.",
+    "site":"googlebook.google"
+  },
+  {
+    "title":"Show HN: Needle: We Distilled Gemini Tool Calling into a 26M Model",
+    "link":"https:\/\/github.com\/cactus-compute\/needle",
+    "rank":"19.",
+    "site":"github.com\/cactus-compute"
+  },
+  {
+    "title":"Open Source Resistance: keep OSS alive on company time",
+    "link":"https:\/\/ossresistance.com\/",
+    "rank":"20.",
+    "site":"ossresistance.com"
+  },
+  {
+    "title":"The Boring Part of Bell Labs (2025)",
+    "link":"https:\/\/acesounderglass.com\/2025\/11\/15\/the-boring-part-of-bell-labs\/",
+    "rank":"21.",
+    "site":"acesounderglass.com"
+  },
+  {
+    "title":"Why senior developers fail to communicate their expertise",
+    "link":"https:\/\/www.nair.sh\/guides-and-opinions\/communicating-your-expertise\/why-senior-developers-fail-to-communicate-their-expertise",
+    "rank":"22.",
+    "site":"nair.sh"
+  },
+  {
+    "title":"How to make your text look futuristic (2016)",
+    "link":"https:\/\/typesetinthefuture.com\/2016\/02\/18\/futuristic\/",
+    "rank":"23.",
+    "site":"typesetinthefuture.com"
+  },
+  {
+    "title":"The limits of Rust, or why you should probably not follow Amazon and Cloudflare",
+    "link":"https:\/\/kerkour.com\/the-limits-of-rust",
+    "rank":"24.",
+    "site":"kerkour.com"
+  },
+  {
+    "title":"CERT is releasing six CVEs for serious security vulnerabilities in dnsmasq",
+    "link":"https:\/\/lists.thekelleys.org.uk\/pipermail\/dnsmasq-discuss\/2026q2\/018471.html",
+    "rank":"25.",
+    "site":"thekelleys.org.uk"
+  },
+  {
+    "title":"Scrcpy v4.0",
+    "link":"https:\/\/github.com\/Genymobile\/scrcpy\/releases\/tag\/v4.0",
+    "rank":"26.",
+    "site":"github.com\/genymobile"
+  },
+  {
+    "title":"When “idle” isn't idle: how a Linux kernel optimization became a QUIC bug",
+    "link":"https:\/\/blog.cloudflare.com\/quic-death-spiral-fix\/",
+    "rank":"27.",
+    "site":"cloudflare.com"
+  },
+  {
+    "title":"Rendering the Sky, Sunsets, and Planets",
+    "link":"https:\/\/blog.maximeheckel.com\/posts\/on-rendering-the-sky-sunsets-and-planets\/",
+    "rank":"28.",
+    "site":"maximeheckel.com"
+  },
+  {
+    "title":"Traceway: MIT-licensed observability stack you can self-host in ~90s",
+    "link":"https:\/\/github.com\/tracewayapp\/traceway",
+    "rank":"29.",
+    "site":"github.com\/tracewayapp"
+  },
+  {
+    "title":"Quack: The DuckDB Client-Server Protocol",
+    "link":"https:\/\/duckdb.org\/2026\/05\/12\/quack-remote-protocol",
+    "rank":"30.",
+    "site":"duckdb.org"
+  },
+  {
+    "title":"Quack: The DuckDB Client-Server Protocol",
+    "link":"https:\/\/duckdb.org\/2026\/05\/12\/quack-remote-protocol",
+    "rank":"31.",
+    "site":"duckdb.org"
+  },
+  {
+    "title":"My graduation cap runs Rust",
+    "link":"https:\/\/ericswpark.com\/blog\/2026\/2026-05-12-my-graduation-cap-runs-rust\/",
+    "rank":"32.",
+    "site":"ericswpark.com"
+  },
+  {
+    "title":"As researchers age, they produce less disruptive work",
+    "link":"https:\/\/nautil.us\/is-this-why-science-advances-one-funeral-at-a-time-1280650",
+    "rank":"33.",
+    "site":"nautil.us"
+  },
+  {
+    "title":"The vi family",
+    "link":"https:\/\/lpar.ATH0.com\/posts\/2026\/05\/the-vi-family\/",
+    "rank":"34.",
+    "site":"ath0.com"
+  },
+  {
+    "title":"The Future of Obsidian Plugins",
+    "link":"https:\/\/obsidian.md\/blog\/future-of-plugins\/",
+    "rank":"35.",
+    "site":"obsidian.md"
+  },
+  {
+    "title":"Kraftwerk's radical 1976 track",
+    "link":"https:\/\/www.bbc.com\/culture\/article\/20260511-kraftwerks-radical-1976-track-radioactivity-became-an-anti-nuclear-anthem",
+    "rank":"36.",
+    "site":"bbc.com"
+  },
+  {
+    "title":"Reimagining the mouse pointer for the AI era",
+    "link":"https:\/\/deepmind.google\/blog\/ai-pointer\/",
+    "rank":"37.",
+    "site":"deepmind.google"
+  },
+  {
+    "title":"EU browser choice rules send millions more users Firefox's way",
+    "link":"https:\/\/www.theregister.com\/software\/2026\/05\/12\/eu-law-bestows-6m-more-firefox-users-upon-us-moz-says\/5238623",
+    "rank":"38.",
+    "site":"theregister.com"
+  },
+  {
+    "title":"SecurityBaseline.eu",
+    "link":"https:\/\/internetcleanup.foundation\/2026\/05\/european-governments-3000-tracking-sites-1000-phpmyadmins-and-99pct-poorly-encrypted-email-introducing-securitybaseline-eu\/",
+    "rank":"39.",
+    "site":"internetcleanup.foundation"
+  },
+  {
+    "title":"Fc, a lossless compressor for floating-point streams",
+    "link":"https:\/\/github.com\/xtellect\/fc",
+    "rank":"40.",
+    "site":"github.com\/xtellect"
+  },
+  {
+    "title":"What if there was no BASIC in EndBASIC?",
+    "link":"https:\/\/blogsystem5.substack.com\/p\/no-basic-in-endbasic",
+    "rank":"41.",
+    "site":"blogsystem5.substack.com"
+  },
+  {
+    "title":"Up in Smoke",
+    "link":"https:\/\/thebaffler.com\/odds-and-ends\/the-profession-that-does-not-exist-symposium",
+    "rank":"42.",
+    "site":"thebaffler.com"
+  },
+  {
+    "title":"Redis and the Cost of Ambition",
+    "link":"https:\/\/charlesleifer.com\/blog\/redis-and-the-cost-of-ambition\/",
+    "rank":"43.",
+    "site":"charlesleifer.com"
+  },
+  {
+    "title":"Tell NYT, Atlantic, USA Today to keep Wayback Machine",
+    "link":"https:\/\/www.savethearchive.com\/newsleaders\/",
+    "rank":"44.",
+    "site":"savethearchive.com"
+  },
+  {
+    "title":"Bambu Lab is abusing the open source social contract",
+    "link":"https:\/\/www.jeffgeerling.com\/blog\/2026\/bambu-lab-abusing-open-source-social-contract\/",
+    "rank":"45.",
+    "site":"jeffgeerling.com"
+  },
+  {
+    "title":"What Is BusyBox?",
+    "link":"https:\/\/specular.fi\/post\/what-is-busybox",
+    "rank":"46.",
+    "site":"specular.fi"
+  },
+  {
+    "title":"Starship V3",
+    "link":"https:\/\/www.spacex.com\/updates#starship-v3",
+    "rank":"47.",
+    "site":"spacex.com"
+  },
+  {
+    "title":"Show HN: Agentic interface for mainframes and COBOL",
+    "link":"https:\/\/www.hypercubic.ai\/hopper",
+    "rank":"48.",
+    "site":"hypercubic.ai"
+  },
+  {
+    "title":"When life gives you lemons, write better error messages",
+    "link":"https:\/\/wix-ux.com\/when-life-gives-you-lemons-write-better-error-messages-46c5223e1a2f",
+    "rank":"49.",
+    "site":"wix-ux.com"
+  },
+  {
+    "title":"I made Rust’s cargo copy but for CPP",
+    "link":"https:\/\/github.com\/user-with-username\/crow",
+    "rank":"50.",
+    "site":"github.com\/user-with-username"
+  },
+  {
+    "title":"Launch HN: Voker (YC S24) – Analytics for AI Agents",
+    "link":"https:\/\/voker.ai",
+    "rank":"51.",
+    "site":"voker.ai"
+  },
+  {
+    "title":"Lanzaboote – NixOS Secure Boot",
+    "link":"https:\/\/x86.lol\/generic\/2022\/11\/26\/lanzaboote.html",
+    "rank":"52.",
+    "site":"x86.lol"
+  },
+  {
+    "title":"AI startup upgrades Euro air traffic systems and raises $5.5M",
+    "link":"https:\/\/designverse.ai\/blog",
+    "rank":"53.",
+    "site":"designverse.ai"
+  },
+  {
+    "title":"Show HN: Statewright – Visual state machines that make AI agents reliable",
+    "link":"https:\/\/github.com\/statewright\/statewright",
+    "rank":"54.",
+    "site":"github.com\/statewright"
+  },
+  {
+    "title":"Referer Reality",
+    "link":"https:\/\/www.robinsloan.com\/lab\/referer\/",
+    "rank":"55.",
+    "site":"robinsloan.com"
+  },
+  {
+    "title":"Israel's AI targeting system: how data from a phone become a death sentence",
+    "link":"https:\/\/www.latimes.com\/world-nation\/story\/2026-05-04\/inside-israels-ai-targeting-system-how-data-from-phone-become-death-sentence",
+    "rank":"56.",
+    "site":"latimes.com"
+  },
+  {
+    "title":"Show HN: Gigacatalyst – Extend your SaaS with an embedded AI builder",
+    "link":"item?id=48110593",
+    "rank":"57.",
+    "site":null
+  },
+  {
+    "title":"Foucault's Order of Things Explained with Trading Cards [video]",
+    "link":"https:\/\/www.youtube.com\/watch?v=1TbHYjGvS68",
+    "rank":"58.",
+    "site":"youtube.com"
+  },
+  {
+    "title":"Blaise v0.7.0 (alpha) – Independent of Free Pascal compiler",
+    "link":"https:\/\/github.com\/graemeg\/blaise\/discussions\/24",
+    "rank":"59.",
+    "site":"github.com\/graemeg"
+  },
+  {
+    "title":"Dead.Letter (CVE-2026-45185) – How XBOW found an unauthenticated RCE on Exim",
+    "link":"https:\/\/xbow.com\/blog\/dead-letter-cve-2026-45185-xbow-found-rce-exim",
+    "rank":"60.",
+    "site":"xbow.com"
+  },
+  {
+    "title":"EFF to 4th Circuit: Electronic Device Searches at the Border Require a Warrant",
+    "link":"https:\/\/www.eff.org\/deeplinks\/2026\/05\/eff-fourth-circuit-electronic-device-searches-border-require-warrant",
+    "rank":"61.",
+    "site":"eff.org"
+  },
+  {
+    "title":"Postmortem: TanStack NPM supply-chain compromise",
+    "link":"https:\/\/tanstack.com\/blog\/npm-supply-chain-compromise-postmortem",
+    "rank":"62.",
+    "site":"tanstack.com"
+  },
+  {
+    "title":"Learning Software Architecture",
+    "link":"https:\/\/matklad.github.io\/2026\/05\/12\/software-architecture.html",
+    "rank":"63.",
+    "site":"matklad.github.io"
+  },
+  {
+    "title":"Canada’s Bill C-22 Is a Repackaged Version of Last Year’s Surveillance Nightmare",
+    "link":"https:\/\/www.eff.org\/deeplinks\/2026\/05\/canadas-bill-c-22-repackaged-version-last-years-surveillance-nightmare",
+    "rank":"64.",
+    "site":"eff.org"
+  },
+  {
+    "title":"War and Data Centers Are Driving Up the Cost of Fiber Optic Cable",
+    "link":"https:\/\/www.404media.co\/war-and-data-centers-are-driving-up-the-cost-of-fiber-optic-cable\/",
+    "rank":"65.",
+    "site":"404media.co"
+  },
+  {
+    "title":"Screenshots of Old Desktop OSes",
+    "link":"http:\/\/www.typewritten.org\/Media\/",
+    "rank":"66.",
+    "site":"typewritten.org"
+  },
+  {
+    "title":"I hate soldering",
+    "link":"https:\/\/user8.bearblog.dev\/rant\/",
+    "rank":"67.",
+    "site":"user8.bearblog.dev"
+  },
+  {
+    "title":"Extremely Low Frequencies",
+    "link":"https:\/\/computer.rip\/2026-05-09-extremely-low-frequencies.html",
+    "rank":"68.",
+    "site":"computer.rip"
+  },
+  {
+    "title":"Europe builds deep. Korea builds fast. General argues neither is enough alone",
+    "link":"https:\/\/vulpesetleo.substack.com\/p\/lessons-from-ukraine-industrial-base",
+    "rank":"69.",
+    "site":"vulpesetleo.substack.com"
+  },
+  {
+    "title":"Software Internals Book Club",
+    "link":"https:\/\/eatonphil.com\/bookclub.html",
+    "rank":"70.",
+    "site":"eatonphil.com"
+  },
+  {
+    "title":"Hardware Attestation as Monopoly Enabler",
+    "link":"https:\/\/grapheneos.social\/@GrapheneOS\/116550899908879585",
+    "rank":"71.",
+    "site":"grapheneos.social"
+  },
+  {
+    "title":"Riding the D in Los Angeles: city hopes new subway stations will be game changer",
+    "link":"https:\/\/www.theguardian.com\/us-news\/2026\/may\/09\/los-angeles-subway-public-transportation",
+    "rank":"72.",
+    "site":"theguardian.com"
+  },
+  {
+    "title":"Testing UPS Output Waveforms",
+    "link":"https:\/\/www.lttlabs.com\/articles\/2026\/05\/12\/ups-exploration",
+    "rank":"73.",
+    "site":"lttlabs.com"
+  },
+  {
+    "title":"The Surprisingly Long Life of the Vacuum Tube",
+    "link":"https:\/\/www.construction-physics.com\/p\/the-surprisingly-long-life-of-the",
+    "rank":"74.",
+    "site":"construction-physics.com"
+  },
+  {
+    "title":"Zero-native – Build native desktop apps with web UI",
+    "link":"https:\/\/zero-native.dev",
+    "rank":"75.",
+    "site":"zero-native.dev"
+  },
+  {
+    "title":"If AI writes your code, why use Python?",
+    "link":"https:\/\/medium.com\/@NMitchem\/if-ai-writes-your-code-why-use-python-bf8c4ba1a055",
+    "rank":"76.",
+    "site":"medium.com\/nmitchem"
+  },
+  {
+    "title":"Show HN: TikTok but for scientific papers",
+    "link":"https:\/\/andreaturchet.github.io\/website\/index.html",
+    "rank":"77.",
+    "site":"andreaturchet.github.io"
+  },
+  {
+    "title":"Bullshit Machines",
+    "link":"https:\/\/thebullshitmachines.com",
+    "rank":"78.",
+    "site":"thebullshitmachines.com"
+  },
+  {
+    "title":"A lost ancient script reveals how writing as we know it began",
+    "link":"https:\/\/www.newscientist.com\/article\/2524042-a-lost-ancient-script-reveals-how-writing-as-we-know-it-really-began\/",
+    "rank":"79.",
+    "site":"newscientist.com"
+  },
+  {
+    "title":"Google finds first AI-developed zero-day that bypasses 2FA",
+    "link":"https:\/\/www.tomshardware.com\/tech-industry\/cyber-security\/google-finds-first-ai-developed-zero-day-that-bypasses-2fa-self-morphing-malware-and-gemini-powered-backdoors-signal-a-new-era-of-cybercrime",
+    "rank":"80.",
+    "site":"tomshardware.com"
+  },
+  {
+    "title":"The Emacsification of Software",
+    "link":"https:\/\/sockpuppet.org\/blog\/2026\/05\/12\/emacsification\/",
+    "rank":"81.",
+    "site":"sockpuppet.org"
+  },
+  {
+    "title":"Local AI needs to be the norm",
+    "link":"https:\/\/unix.foo\/posts\/local-ai-needs-to-be-norm\/",
+    "rank":"82.",
+    "site":"unix.foo"
+  },
+  {
+    "title":"YellowKey Bitlocker Bypass Vulnerability",
+    "link":"https:\/\/github.com\/Nightmare-Eclipse\/YellowKey",
+    "rank":"83.",
+    "site":"github.com\/nightmare-eclipse"
+  },
+  {
+    "title":"Beyond Semantic Similarity",
+    "link":"https:\/\/arxiv.org\/abs\/2605.05242",
+    "rank":"84.",
+    "site":"arxiv.org"
+  },
+  {
+    "title":"They Live (1988) inspired Adblocker",
+    "link":"https:\/\/github.com\/davmlaw\/they_live_adblocker",
+    "rank":"85.",
+    "site":"github.com\/davmlaw"
+  },
+  {
+    "title":"The Real Story of Troy",
+    "link":"https:\/\/storica.club\/blog\/troy-was-real\/",
+    "rank":"86.",
+    "site":"storica.club"
+  },
+  {
+    "title":"Instructure pays ransom to Canvas hackers",
+    "link":"https:\/\/www.insidehighered.com\/news\/tech-innovation\/administrative-tech\/2026\/05\/11\/instructure-pays-ransom-canvas-hackers",
+    "rank":"87.",
+    "site":"insidehighered.com"
+  },
+  {
+    "title":"Profiling.sampling – Statistical Profiler",
+    "link":"https:\/\/docs.python.org\/3.15\/library\/profiling.sampling.html#module-profiling.sampling",
+    "rank":"88.",
+    "site":"python.org"
+  },
+  {
+    "title":"Docker images are hundreds of MB; a full game engine compiles to 35MB WASM",
+    "link":"https:\/\/bogomolov.work\/blog\/posts\/wasm-vs-docker\/",
+    "rank":"89.",
+    "site":"bogomolov.work"
+  },
+  {
+    "title":"Microsoft's LinkedIn Is Cutting Jobs in Latest Industry Cull",
+    "link":"https:\/\/www.bloomberg.com\/news\/articles\/2026-05-13\/microsoft-s-linkedin-is-cutting-jobs-in-latest-industry-cull",
+    "rank":"90.",
+    "site":"bloomberg.com"
+  }
+]
