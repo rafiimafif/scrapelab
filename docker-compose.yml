@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  dashboard:
+    build: .
+    container_name: scrapelab_dashboard
+    restart: unless-stopped
+    ports:
+      - "8050:8050"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: python main.py dashboard --host 0.0.0.0
+
+  scheduler:
+    build: .
+    container_name: scrapelab_scheduler
+    restart: unless-stopped
+    volumes:
+      - ./data:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: python main.py schedule

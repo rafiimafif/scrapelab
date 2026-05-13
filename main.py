@@ -31,6 +31,7 @@ def cmd_scrape(args):
     config = load_config(args.config)
     from scraper.scraper_router import ScraperRouter
     from pipeline.cleaner import DataCleaner
+    from pipeline.watchdog import DataWatchdog
 
     router = ScraperRouter(config)
 
@@ -38,13 +39,23 @@ def cmd_scrape(args):
         raw_df = router.run_single(args.target)
         if raw_df is not None:
             cleaner = DataCleaner(config)
-            cleaner.clean(raw_df, args.target, output_dir=args.output or "data/latest")
+            cleaned = cleaner.clean(raw_df, args.target, output_dir=args.output or "data/latest")
+            
+            watchdog = DataWatchdog(config)
+            report = watchdog.analyze(cleaned, args.target)
+            if report["anomalies_detected"]:
+                logger.warning("🚨 Watchdog Alerts for '%s':\n%s", args.target, "\n".join(report["alerts"]))
+            
     else:
         raw_dfs = router.run_all()
         cleaner = DataCleaner(config)
         out_dir = args.output or "data/latest"
+        watchdog = DataWatchdog(config)
         for name, raw_df in raw_dfs.items():
-            cleaner.clean(raw_df, name, output_dir=out_dir)
+            cleaned = cleaner.clean(raw_df, name, output_dir=out_dir)
+            report = watchdog.analyze(cleaned, name)
+            if report["anomalies_detected"]:
+                logger.warning("🚨 Watchdog Alerts for '%s':\n%s", name, "\n".join(report["alerts"]))
 
     logger.info("Done!")
 

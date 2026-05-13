@@ -21,6 +21,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from scraper.scraper_router import ScraperRouter
 from pipeline.cleaner import DataCleaner
 from pipeline.validator import SchemaValidator
+from pipeline.watchdog import DataWatchdog
 
 # ---- Logging ---- #
 logging.basicConfig(
@@ -81,6 +82,17 @@ def run_scrape_job():
             if report["issues"]:
                 for issue in report["issues"]:
                     summary_lines.append(f"    - {issue}")
+
+        # 4. Watchdog Anomaly Detection
+        watchdog = DataWatchdog(config)
+        for name, cleaned_df in cleaned_dfs.items():
+            watchdog_report = watchdog.analyze(cleaned_df, name, current_timestamp=timestamp)
+            if watchdog_report["anomalies_detected"]:
+                summary_lines.append(f"  🚨 WATCHDOG ALERT [{name}]:")
+                for alert in watchdog_report["alerts"]:
+                    summary_lines.append(f"    - {alert}")
+            else:
+                summary_lines.append(f"  🐕 Watchdog [{name}]: No anomalies detected.")
 
         summary_lines.append(f"\nOutput directory: {output_dir}")
         summary_lines.append("Run completed successfully.")

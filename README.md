@@ -25,6 +25,12 @@ ScrapeLab is a Python-based Advanced Data Scraper with Visual Dashboards. It dem
 - Fills missing values (forward-fill, mean imputation, or sentinel)
 - Produces an audit report for every cleaning run
 
+### 🐕 Automated Data Watchdog
+- **Data Drift Detection** — Automatically compares current scrape against previous runs
+- **Volume Anomaly Alerts** — Detects sudden drops or spikes in scraped row count
+- **Schema & Quality Guard** — Alerts if columns disappear or null percentages spike
+- Integrated into the automated scheduler for proactive email alerts
+
 ### 📊 Interactive Dashboard (Plotly + Dash)
 - Dark-themed lab UI with accent green (`#00c896`)
 - Sidebar with dataset selector, column filters, and search
@@ -50,7 +56,8 @@ scrapelab/
 │   └── scraper_router.py      # Decides which scraper to use
 ├── pipeline/
 │   ├── cleaner.py             # Pandas cleaning pipeline
-│   └── validator.py           # Schema validation
+│   ├── validator.py           # Schema validation
+│   └── watchdog.py            # Automated data drift & anomaly detector
 ├── dashboard/
 │   ├── app.py                 # Dash app entry point
 │   ├── layout.py              # UI layout definition
@@ -66,12 +73,29 @@ scrapelab/
 
 ## 🚀 Setup
 
-### Prerequisites
+### Option 1: Docker (Recommended)
+The easiest way to run the full stack (Dashboard + Automated Scheduler) is using Docker Compose.
+
+```bash
+# Clone the repository
+git clone <repo-url>
+cd scrapelab
+
+# Build and start the containers in the background
+docker-compose up -d --build
+
+# The Dashboard will be available at http://localhost:8050
+# View scheduler logs:
+docker-compose logs -f scheduler
+```
+
+### Option 2: Local Installation
+
+#### Prerequisites
 - Python 3.10+
 - Google Chrome (for Selenium dynamic scraping)
 
-### Installation
-
+#### Installation
 ```bash
 # Clone the repository
 git clone <repo-url>
