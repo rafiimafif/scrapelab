@@ -22,8 +22,12 @@ logger = logging.getLogger("scrapelab")
 
 def load_config(path: str = None) -> dict:
     path = path or os.path.join(os.path.dirname(__file__), "config.yaml")
-    with open(path, "r") as f:
-        return yaml.safe_load(f)
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            return yaml.safe_load(f)
+    except Exception as e:
+        logger.error("Failed to load config from %s: %s", path, e)
+        raise
 
 
 def cmd_scrape(args):

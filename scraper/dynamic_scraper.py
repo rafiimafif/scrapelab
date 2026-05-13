@@ -81,9 +81,12 @@ class DynamicScraper:
         """
         Scrape a target using Selenium. Returns a list of row dicts.
         """
-        self._init_driver()
         try:
+            self._init_driver()
             return self._do_scrape(target)
+        except Exception as e:
+            logger.error("Failed to scrape '%s': %s", target.get("name"), e)
+            return []
         finally:
             self._quit_driver()
 

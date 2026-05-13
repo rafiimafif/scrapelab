@@ -72,31 +72,20 @@ class DataCleaner:
 
         # 6. Fill missing values
         strategy = self.cfg.get("fill_strategy", "sentinel")
-        nulls_filled = 0
-        if strategy == "forward_fill":
-            nulls_before = df.isnull().sum().sum()
-            df = df.ffill()
-            nulls_filled = nulls_before - df.isnull().sum().sum()
-        elif strategy == "mean":
-            for col in df.select_dtypes(include=[np.number]).columns:
-                n = df[col].isnull().sum()
-                if n > 0:
-                    df[col] = df[col].fillna(df[col].mean())
-                    nulls_filled += n
-            sentinel = self.cfg.get("sentinel_value", "N/A")
-            for col in df.select_dtypes(include=["object"]).columns:
-                n = df[col].isnull().sum()
-                if n > 0:
-                    df[col] = df[col].fillna(sentinel)
-                    nulls_filled += n
-        else:  # sentinel
-            sentinel = self.cfg.get("sentinel_value", "N/A")
-            for col in df.columns:
-                n = df[col].isnull().sum()
-                if n > 0:
-                    df[col] = df[col].fillna(sentinel)
-                    nulls_filled += n
+        sentinel = self.cfg.get("sentinel_value", "N/A")
+        nulls_before = df.isnull().sum().sum()
 
+        if strategy == "forward_fill":
+            df = df.ffill()
+        elif strategy == "mean":
+            # Fill numeric with mean, others with sentinel
+            numeric_cols = df.select_dtypes(include=[np.number]).columns
+            df[numeric_cols] = df[numeric_cols].fillna(df[numeric_cols].mean())
+            df = df.fillna(sentinel)
+        else:  # sentinel
+            df = df.fillna(sentinel)
+
+        nulls_filled = nulls_before - df.isnull().sum().sum()
         report["nulls_filled"] = int(nulls_filled)
         report["final_rows"] = len(df)
         report["final_cols"] = len(df.columns)

@@ -122,10 +122,24 @@ def _send_email(email_cfg: dict, body: str):
         msg["From"] = email_cfg["sender"]
         msg["To"] = email_cfg["recipient"]
 
-        with smtplib.SMTP(email_cfg["smtp_server"], email_cfg["smtp_port"]) as server:
-            server.starttls()
-            server.login(email_cfg["sender"], email_cfg["password"])
-            server.send_message(msg)
+        # Ensure credentials are provided if SMTP login is expected
+        if not email_cfg.get("password"):
+            logger.warning("SMTP password is empty; skipping email notification.")
+            return
+
+        # Use SMTP_SSL for a more secure initial connection if supported
+        # Note: If server only supports STARTTLS on port 587, use SMTP + starttls()
+        use_ssl = email_cfg.get("smtp_port") == 465
+        
+        if use_ssl:
+            with smtplib.SMTP_SSL(email_cfg["smtp_server"], email_cfg["smtp_port"]) as server:
+                server.login(email_cfg["sender"], email_cfg["password"])
+                server.send_message(msg)
+        else:
+            with smtplib.SMTP(email_cfg["smtp_server"], email_cfg["smtp_port"]) as server:
+                server.starttls()
+                server.login(email_cfg["sender"], email_cfg["password"])
+                server.send_message(msg)
 
         logger.info("Summary email sent to %s", email_cfg["recipient"])
     except Exception as exc:
